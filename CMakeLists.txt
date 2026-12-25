@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.22)
 project(ZombieCards C CXX)
 include(FetchContent)
-set(PLATFORM Android)
+set(PLATFORM Android CACHE STRING "" FORCE)
 set(BUILD_EXAMPLES OFF CACHE BOOL "" FORCE)
 FetchContent_Declare(raylib GIT_REPOSITORY https://github.com/raysan5/raylib.git GIT_TAG 5.5 GIT_SHALLOW TRUE)
 FetchContent_MakeAvailable(raylib)
